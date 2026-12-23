@@ -1,7 +1,7 @@
 name: flutter_image_grids
 description: "Stylish Image Grids with network, asset, file & memory support. Platform-independent UI package."
 version: 2.0.1
-homepage: "https://github.com/softpixel-in/image_grids"
+homepage: "https://github.com/Najeer-k11/image_grids"
 
 environment:
   sdk: ^3.9.0
